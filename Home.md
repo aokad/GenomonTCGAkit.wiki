@@ -2,7 +2,7 @@ Welcome to the GenomonToolkit wiki!
 
 # 主な手順
 
-[大量解析の手順](main-flow-%28mass-analysis%29)
+[大量解析の手順](1.1-main-flow-%28mass-analysis%29)
 
 
 # each mothods
