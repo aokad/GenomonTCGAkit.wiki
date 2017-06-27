@@ -2,11 +2,9 @@
 
 ## v2.0 (GDCPortal)
 
- - [Home.md                       ](Home.md)
- - [1.1. メインフロー]('1.1_main-flow_mass-analysis.md')
- - [2.1. check_bam](2.1_check_bam.md)
- - [2.2. create_samplesheet](2.2_create_samplesheet.md)
- - [2.99. about_bam_directory](2.99_about_bam_directory.md)
+ - [Home](Home.md)
+ - [check_bam](2.1_check_bam.md)
+ - [create_samplesheet](2.2_create_samplesheet.md)
 
 ---
 
@@ -21,5 +19,5 @@
  - [2.3. check_singlebam](v1.0_2.3_check_singlebam.md)
  - [2.4. create_samplesheet](v1.0_2.4_create_samplesheet.md)
  - [2.99. bamのディレクトリ構成について](v1.0_2.99_about_bam_directory.md)
- - [【補足】sample-code]('v1.0_infomation-sample-code.md)
+ - [【補足】sample-code](v1.0_infomation_sample-code.md)
 
