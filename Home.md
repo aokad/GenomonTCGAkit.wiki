@@ -10,18 +10,18 @@ Welcome to the GenomonToolkit wiki!
 
 上から順に実行されることを想定していますが、単独でも動作可能です。
 
-# 最新バージョン
+## 最新バージョン
 
-## v2.0 (GDCPortal)
+### v2.0 (GDCPortal)
 
  1. [check_bam](2.1_check_bam.md)
  2. [create_samplesheet](2.2_create_samplesheet.md)
 
 ---
 
-# 過去バージョン
+## 過去バージョン
 
-## v1.0 (CGHub)
+### v1.0 (CGHub)
 
  - [Home](v1.0_Home.md)
  - [1.1. メインフロー](v1.0_1.1_main-flow_mass-analysis.md)
